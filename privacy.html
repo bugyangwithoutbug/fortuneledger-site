@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>签账 · 隐私政策</title>
+  <style>
+    :root { --bg: #faf6ee; --card: #fffdf8; --ink: #2b241d; --muted: #6c6053; --accent: #b83c2a; --line: #e9dfd0; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif; background: var(--bg); color: var(--ink); line-height: 1.75; }
+    main { max-width: 720px; margin: 0 auto; padding: 48px 20px 64px; }
+    header { margin-bottom: 28px; }
+    .tag { display: inline-block; font-size: 12px; letter-spacing: 0.08em; color: var(--accent); border: 1px solid var(--accent); border-radius: 999px; padding: 2px 10px; margin-bottom: 12px; }
+    h1 { margin: 0 0 8px; font-size: 30px; font-weight: 700; }
+    .meta { color: var(--muted); font-size: 14px; }
+    section { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 22px 24px; margin-bottom: 16px; }
+    h2 { margin: 0 0 10px; font-size: 18px; color: var(--accent); }
+    p, li { margin: 0 0 10px; font-size: 15px; }
+    ul { padding-left: 20px; margin: 0; }
+    a { color: var(--accent); }
+    footer { text-align: center; color: var(--muted); font-size: 13px; margin-top: 28px; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="tag">签账 · FortuneLedger</div>
+      <h1>隐私政策</h1>
+      <p class="meta">更新日期：2026年12月24日 · 适用版本：iOS 1.0 及后续版本</p>
+    </header>
+
+    <section>
+      <h2>一、核心承诺</h2>
+      <p>《签账》是一款纯本地单机记账应用。<strong>我们不要求注册账号、不运营自建业务服务器、不接入任何第三方广告/统计/崩溃追踪 SDK，也不向开发者或任何第三方出售、共享你的个人数据。</strong></p>
+    </section>
+
+    <section>
+      <h2>二、数据存储与处理方式</h2>
+      <ul>
+        <li><strong>本地账本与签册</strong>：你的收支记录、分类、月度预算、周期规则、桌面图标偏好及签册收藏均仅保存在你的设备本地（Apple SwiftData 与 UserDefaults），开发者无法访问。</li>
+        <li><strong>语音记账（可选）</strong>：在你主动授权麦克风与语音识别权限并使用语音记账时，应用会调用 Apple 原生语音框架将口述文字化，音频可能会发送至 Apple 语音识别服务器处理；开发者不接收、不存储任何录音文件。</li>
+        <li><strong>支付截图识图（可选）</strong>：使用「从相册选截图」时通过系统选择器免全库授权读取单张图片；使用「读取最近截图」时需相册读取权限，若原图位于你的 iCloud 照片，系统框架会从 Apple iCloud 拉取原图。所有 OCR 文字识别均在设备本地通过 Apple Vision 框架完成，图片不会上传至开发者服务器。</li>
+        <li><strong>保存签卡到相册（可选）</strong>：仅在你主动点击「存图到相册」时申请「仅添加照片」权限，用于保存明信片图片；分享海报默认隐藏账单金额，需你手动切换显示。</li>
+        <li><strong>面容 ID / 设备密码锁（可选）</strong>：仅在你开启「隐私保护」时通过系统本地认证保护界面查看，应用不获取或存储任何生物特征信息。</li>
+        <li><strong>导入与备份（可选）</strong>：你主动导出的完整备份（JSON）与账单表格（CSV）为未加密明文文件，由你自行通过系统「文件」App 妥善保管或删除。</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>三、网络请求与第三方服务</h2>
+      <p>当前版本不包含任何开发者自建域名网络接口，也不含第三方统计、广告或社交追踪服务。唯一可能发生的网络交互来自你主动启用的 Apple 系统级服务（如 Apple 语音识别或 iCloud 照片原图拉取），遵循 Apple 自身隐私政策。</p>
+    </section>
+
+    <section>
+      <h2>四、你的数据控制权</h2>
+      <p>你可以随时在应用内编辑或删除单条账单，通过系统「设置 → 签账」撤回麦克风、语音识别或相册权限，或直接卸载应用以彻底清除保存在本机的全部数据。</p>
+    </section>
+
+    <section>
+      <h2>五、未成年人保护</h2>
+      <p>《签账》不含社交、内购或广告功能，无账号注册，不主动收集任何未成年人个人信息。</p>
+    </section>
+
+    <section>
+      <h2>六、联系我们</h2>
+      <p>如对本隐私政策或数据处理方式有任何疑问，请通过开发者技术支持邮箱联系：<a href="mailto:qianzhang.support@gmail.com">qianzhang.support@gmail.com</a>。</p>
+    </section>
+
+    <footer>签账（FortuneLedger）· 开发者：Yang Wang</footer>
+  </main>
+</body>
+</html>

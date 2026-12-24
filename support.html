@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>签账 · 技术支持</title>
+  <style>
+    :root { --bg: #faf6ee; --card: #fffdf8; --ink: #2b241d; --muted: #6c6053; --accent: #b83c2a; --line: #e9dfd0; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif; background: var(--bg); color: var(--ink); line-height: 1.75; }
+    main { max-width: 720px; margin: 0 auto; padding: 48px 20px 64px; }
+    header { margin-bottom: 28px; }
+    .tag { display: inline-block; font-size: 12px; letter-spacing: 0.08em; color: var(--accent); border: 1px solid var(--accent); border-radius: 999px; padding: 2px 10px; margin-bottom: 12px; }
+    h1 { margin: 0 0 8px; font-size: 30px; font-weight: 700; }
+    .meta { color: var(--muted); font-size: 14px; }
+    section { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 22px 24px; margin-bottom: 16px; }
+    h2 { margin: 0 0 10px; font-size: 18px; color: var(--accent); }
+    h3 { margin: 14px 0 4px; font-size: 15px; }
+    p { margin: 0 0 10px; font-size: 15px; }
+    a { color: var(--accent); }
+    footer { text-align: center; color: var(--muted); font-size: 13px; margin-top: 28px; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="tag">签账 · FortuneLedger</div>
+      <h1>技术支持与常见问题</h1>
+      <p class="meta">纯本地、无广告的极简记账与每日一签</p>
+    </header>
+
+    <section>
+      <h2>联系方式</h2>
+      <p>如遇异常、数据导入问题或有功能建议，请发送邮件至：<a href="mailto:qianzhang.support@gmail.com">qianzhang.support@gmail.com</a>（建议附带 iOS 版本与问题截图，以便更快排查）。</p>
+    </section>
+
+    <section>
+      <h2>常见问题</h2>
+      <h3>1. 数据会上传到云端吗？换手机怎么迁移？</h3>
+      <p>所有账单与签册仅保存在本机。换机前请前往「小铺设置 → 账单导入与备份 → 导出完整备份」，将 JSON 备份文件存到「文件」或 iCloud 云盘，在新设备安装后选择「从文件恢复」即可。</p>
+      <h3>2. 如何导入其他记账软件的账单？</h3>
+      <p>在「小铺设置 → 账单导入与备份」中选择 CSV/TSV 账单文件（支持多选和跨年份合并），系统会自动识别分隔符并防止重复导入；备注为空时会保留原始类别名称。</p>
+      <h3>3. 语音记账或截图识别无法使用怎么办？</h3>
+      <p>请前往 iPhone「设置 → 签账」确认已开启麦克风、语音识别或照片权限。如暂不授权，也可以直接在首页点「记一笔」手动录入，或在语音界面切换为打字输入一句话记账。</p>
+      <h3>4. 不想看每日一签怎么办？</h3>
+      <p>可在「小铺设置 → 每日一签」中切换为「纯记账」模式，隐藏全部求签入口；也可单独关闭「俏皮小凶模式」。所有签文均为原创治愈短诗，仅供日常轻松娱乐与自我鼓励。</p>
+      <h3>5. 字体许可</h3>
+      <p>应用内置楷体基于「霞鹜文楷 Lite」（SIL Open Font License 1.1），完整许可文本可在「小铺设置」底部「字体许可（OFL）」查看。</p>
+    </section>
+
+    <footer>签账（FortuneLedger）· 开发者：Yang Wang</footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>签账 · 极简本地记账与每日一签</title>
+  <style>
+    :root { --bg: #faf6ee; --card: #fffdf8; --ink: #2b241d; --muted: #6c6053; --accent: #b83c2a; --line: #e9dfd0; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Helvetica Neue", sans-serif; background: var(--bg); color: var(--ink); line-height: 1.75; }
+    main { max-width: 640px; margin: 0 auto; padding: 64px 20px; text-align: center; }
+    .tag { display: inline-block; font-size: 12px; letter-spacing: 0.08em; color: var(--accent); border: 1px solid var(--accent); border-radius: 999px; padding: 2px 12px; margin-bottom: 14px; }
+    h1 { margin: 0 0 10px; font-size: 32px; font-weight: 700; }
+    .desc { color: var(--muted); font-size: 15px; margin: 0 0 28px; }
+    .links { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    @media (max-width: 480px) { .links { grid-template-columns: 1fr; } }
+    a.card { display: block; background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 22px 20px; text-decoration: none; color: var(--ink); transition: border-color 0.15s; }
+    a.card:hover { border-color: var(--accent); }
+    a.card strong { display: block; font-size: 17px; color: var(--accent); margin-bottom: 4px; }
+    a.card span { font-size: 13px; color: var(--muted); }
+    footer { color: var(--muted); font-size: 13px; margin-top: 36px; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="tag">签账 · FortuneLedger</div>
+    <h1>记一笔账，抽一支签</h1>
+    <p class="desc">纯本地、零账号、无广告的日常记账与治愈系每日一签。</p>
+    <div class="links">
+      <a class="card" href="./privacy.html">
+        <strong>隐私政策</strong>
+        <span>纯本地存储与权限说明</span>
+      </a>
+      <a class="card" href="./support.html">
+        <strong>技术支持</strong>
+        <span>常见问题与联系邮箱</span>
+      </a>
+    </div>
+    <footer>签账（FortuneLedger）· 支持邮箱：<a href="mailto:qianzhang.support@gmail.com" style="color:var(--accent)">qianzhang.support@gmail.com</a></footer>
+  </main>
+</body>
+</html>
